@@ -1,0 +1,224 @@
+.contactPage {
+  width: 100%;
+}
+
+.contactHeader {
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  padding: 160px 24px 80px 24px;
+  text-align: center;
+  border-bottom: 2px solid var(--color-saffron-gold);
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-saffron-gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.title {
+  font-family: var(--font-headings);
+  font-size: 48px;
+  color: var(--color-white);
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: rgba(251, 244, 232, 0.8);
+  max-width: 700px;
+}
+
+.contentSection {
+  background-color: var(--color-ivory);
+  padding: 80px 0;
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  align-items: flex-start;
+}
+
+.ctaCol,
+.mapCol {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ctaCard,
+.infoCard,
+.mapCard {
+  background-color: var(--color-white);
+  border-radius: var(--border-radius-lg);
+  padding: 40px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(43, 27, 20, 0.05);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.whatsappIcon {
+  color: #25d366;
+}
+
+.mapIcon {
+  color: var(--color-burgundy);
+}
+
+.infoIcon {
+  color: var(--color-saffron-gold);
+}
+
+.cardHeader h3 {
+  font-family: var(--font-headings);
+  font-size: 24px;
+  color: var(--color-burgundy);
+}
+
+.cardDesc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-espresso);
+  margin-bottom: 24px;
+}
+
+.whatsappBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  padding: 16px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  width: 100%;
+}
+
+.whatsappBtn:hover {
+  background-color: var(--color-rose-pink);
+  transform: translateY(-2px);
+}
+
+.timingsList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 15px;
+  color: var(--color-espresso);
+}
+
+.addressBlock {
+  background-color: var(--color-ivory);
+  padding: 24px;
+  border-radius: var(--border-radius-md);
+  margin-bottom: 24px;
+  border: 1px dashed rgba(201, 162, 39, 0.3);
+}
+
+.addressTitle {
+  font-size: 14px;
+  color: var(--color-saffron-gold);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.addressText {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-espresso);
+}
+
+.mapBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px solid var(--color-burgundy);
+  color: var(--color-burgundy);
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  width: 100%;
+}
+
+.mapBtn:hover {
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  transform: translateY(-2px);
+}
+
+.socialRow {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(43, 27, 20, 0.08);
+}
+
+.socialRow h4 {
+  font-size: 14px;
+  color: var(--color-saffron-gold);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.socialBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-ivory);
+  color: var(--color-espresso);
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid rgba(43, 27, 20, 0.08);
+}
+
+.socialBtn:hover {
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  border-color: var(--color-burgundy);
+}
+
+@media (max-width: 992px) {
+  .gridContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .ctaCard,
+  .infoCard,
+  .mapCard {
+    padding: 24px;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+}

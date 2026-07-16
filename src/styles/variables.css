@@ -1,0 +1,39 @@
+:root {
+  /* Base Brand Palette */
+  --color-burgundy: #7A1F3D;
+  --color-saffron-gold: #C9A227;
+  --color-ivory: #FBF4E8;
+  --color-espresso: #2B1B14;
+  --color-rose-pink: #E8899E;
+  --color-white: #FFFFFF;
+
+  /* Dynamic Flavor Colors */
+  --flavor-classic: #E39CB3;
+  --flavor-royal-rose: #8E2A48;
+  --flavor-paan-gulkand: #8FAE6B;
+  --flavor-kesar-badam: #D9A441;
+  --flavor-kesar-pista: #B7C285;
+  --flavor-sitafal: #EDE0C8;
+  --flavor-strawberry: #E4536B;
+  --flavor-belgian-choco: #3B2418;
+  --flavor-classic-choco: #4A2E20;
+  --flavor-tender-coconut: #FAF6EF;
+  --flavor-crunchy-oreo: #5E4A3D;
+  --flavor-lotus-biscoff: #C08A45;
+  --flavor-black-currant: #5B2A6E;
+  --flavor-dry-fruits: #C9A227;
+  --flavor-loaded-mango: #F0932B;
+
+  /* Font Families */
+  --font-headings: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+
+  /* Transitions & Shadows */
+  --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  --shadow-sm: 0 2px 8px rgba(43, 27, 20, 0.05);
+  --shadow-md: 0 10px 30px rgba(43, 27, 20, 0.08);
+  --shadow-lg: 0 20px 40px rgba(43, 27, 20, 0.12);
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+}

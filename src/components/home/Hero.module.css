@@ -1,0 +1,237 @@
+.heroSection {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding-top: 100px;
+  background-color: var(--color-ivory);
+}
+
+.bgWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.heroBgImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.04;
+  filter: grayscale(1);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 60%, rgba(251, 244, 232, 0.4) 0%, var(--color-ivory) 70%);
+}
+
+.heroContainer {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.badge {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-saffron-gold);
+  background-color: rgba(201, 162, 39, 0.1);
+  padding: 6px 16px;
+  border-radius: 50px;
+  border: 1px solid rgba(201, 162, 39, 0.2);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.headline {
+  font-family: var(--font-headings);
+  font-size: 58px;
+  line-height: 1.15;
+  color: var(--color-burgundy);
+}
+
+.headline span {
+  color: var(--color-saffron-gold);
+}
+
+.subhead {
+  font-size: 18px;
+  color: var(--color-espresso);
+  line-height: 1.6;
+  max-width: 580px;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  width: 100%;
+}
+
+.primaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  padding: 16px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition-smooth);
+}
+
+.primaryBtn:hover {
+  background-color: var(--color-rose-pink);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(232, 137, 158, 0.3);
+}
+
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 2px solid var(--color-saffron-gold);
+  color: var(--color-burgundy);
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+
+.secondaryBtn:hover {
+  background-color: var(--color-saffron-gold);
+  color: var(--color-espresso);
+  transform: translateY(-2px);
+}
+
+.imageShowcase {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mainImageWrapper {
+  width: 380px;
+  height: 480px;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 4px solid var(--color-white);
+}
+
+.mainProductImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badgeImageWrapper {
+  position: absolute;
+  bottom: -30px;
+  left: -40px;
+  width: 200px;
+  background-color: var(--color-white);
+  border-radius: var(--border-radius-md);
+  padding: 12px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(43, 27, 20, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.badgeProductImage {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: var(--border-radius-sm);
+}
+
+.badgeOverlay {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.badgeTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #55a630;
+}
+
+.badgeSub {
+  font-size: 11px;
+  color: #888;
+}
+
+@media (max-width: 1024px) {
+  .heroSection {
+    padding-top: 120px;
+    padding-bottom: 60px;
+  }
+  
+  .heroContainer {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  
+  .heroContent {
+    align-items: center;
+    text-align: center;
+  }
+  
+  .headline {
+    font-size: 42px;
+  }
+  
+  .buttonGroup {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .buttonGroup {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .primaryBtn,
+  .secondaryBtn {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .mainImageWrapper {
+    width: 280px;
+    height: 360px;
+  }
+  
+  .badgeImageWrapper {
+    left: -10px;
+    bottom: -20px;
+    width: 150px;
+  }
+  
+  .badgeProductImage {
+    height: 90px;
+  }
+}

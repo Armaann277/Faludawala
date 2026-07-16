@@ -1,0 +1,105 @@
+.gallerySection {
+  background-color: var(--color-ivory);
+  padding: 100px 0;
+  width: 100%;
+}
+
+.subtext {
+  text-align: center;
+  max-width: 580px;
+  margin: -32px auto 48px auto;
+  font-size: 15px;
+  color: var(--color-espresso);
+  line-height: 1.6;
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.gridCard {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 4px solid var(--color-white);
+  display: block;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.hoverOverlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(122, 31, 61, 0.85); /* burgundy with opacity */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  opacity: 0;
+  transition: var(--transition-smooth);
+}
+
+.instaIcon {
+  color: var(--color-saffron-gold);
+}
+
+.overlayText {
+  color: var(--color-white);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.gridCard:hover .cardImage {
+  transform: scale(1.08);
+}
+
+.gridCard:hover .hoverOverlay {
+  opacity: 1;
+}
+
+.ctaWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 48px;
+}
+
+.followBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+}
+
+.followBtn:hover {
+  background-color: var(--color-rose-pink);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 992px) {
+  .gridContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .gridContainer {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

@@ -1,0 +1,99 @@
+.card {
+  background-color: var(--color-white);
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(43, 27, 20, 0.06);
+  transition: var(--transition-smooth);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-saffron-gold);
+}
+
+.cardDark {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(251, 244, 232, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cardDark:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: var(--color-saffron-gold);
+}
+
+.imageWrapper {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.productImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.card:hover .productImg {
+  transform: scale(1.05);
+}
+
+.vegBadge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: var(--color-white);
+  color: #55a630;
+  padding: 4px 10px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(85, 166, 48, 0.2);
+}
+
+.vegIcon {
+  fill: #55a630;
+}
+
+.details {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.itemName {
+  font-family: var(--font-headings);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.nameDark {
+  color: var(--color-burgundy);
+}
+
+.nameLight {
+  color: var(--color-white);
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.descDark {
+  color: var(--color-espresso);
+}
+
+.descLight {
+  color: rgba(251, 244, 232, 0.7);
+}

@@ -1,0 +1,184 @@
+.aboutPage {
+  width: 100%;
+}
+
+.aboutHeader {
+  background-color: var(--color-burgundy);
+  color: var(--color-white);
+  padding: 160px 24px 80px 24px;
+  text-align: center;
+  border-bottom: 2px solid var(--color-saffron-gold);
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-saffron-gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.title {
+  font-family: var(--font-headings);
+  font-size: 48px;
+  color: var(--color-white);
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: rgba(251, 244, 232, 0.8);
+  max-width: 700px;
+}
+
+.storyBlock {
+  background-color: var(--color-white);
+  padding: 100px 0;
+}
+
+.storyContainer {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.storyContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.storyText {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-espresso);
+}
+
+.storyImageWrapper {
+  position: relative;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  height: 500px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(43, 27, 20, 0.08);
+}
+
+.storyImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imageOverlayText {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to top, rgba(43, 27, 20, 0.9) 0%, rgba(43, 27, 20, 0) 100%);
+  padding: 40px 24px 24px 24px;
+  color: var(--color-white);
+}
+
+.imageOverlayText h4 {
+  font-family: var(--font-headings);
+  font-size: 20px;
+  color: var(--color-saffron-gold);
+  margin-bottom: 4px;
+}
+
+.imageOverlayText p {
+  font-size: 13px;
+  color: rgba(251, 244, 232, 0.8);
+}
+
+.valuesSection {
+  background-color: var(--color-ivory);
+  padding: 100px 0;
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.valueCard {
+  background-color: var(--color-white);
+  padding: 32px 24px;
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(43, 27, 20, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  transition: var(--transition-smooth);
+}
+
+.valueCard:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-saffron-gold);
+}
+
+.iconBox {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: rgba(122, 31, 61, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px dashed var(--color-burgundy);
+}
+
+.valueIcon {
+  color: var(--color-burgundy);
+}
+
+.valueTitle {
+  font-family: var(--font-headings);
+  font-size: 18px;
+  color: var(--color-burgundy);
+}
+
+.valueDesc {
+  font-size: 13px;
+  color: var(--color-espresso);
+  line-height: 1.6;
+}
+
+@media (max-width: 992px) {
+  .storyContainer {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  
+  .storyImageWrapper {
+    height: 400px;
+    order: 2;
+  }
+  
+  .valuesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+}

@@ -1,0 +1,164 @@
+.showcaseOuterContainer {
+  position: relative;
+  width: 100%;
+}
+
+.stickyBg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.introHeader {
+  position: relative;
+  z-index: 1;
+  padding: 100px 24px 40px 24px;
+  text-align: center;
+}
+
+.introText {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-espresso);
+  transition: var(--transition-smooth);
+}
+
+.lightText {
+  color: rgba(251, 244, 232, 0.8) !important;
+}
+
+.espressoText {
+  color: var(--color-espresso);
+}
+
+.flavorSection {
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  padding: 80px 0;
+  box-sizing: border-box;
+}
+
+.flavorContainer {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.imageSide {
+  display: flex;
+  justify-content: center;
+}
+
+.reverseImage {
+  order: 2;
+}
+
+.imageCard {
+  width: 100%;
+  max-width: 420px;
+  height: 500px;
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 6px solid var(--color-white);
+  transition: transform 0.5s ease;
+}
+
+.imageCard:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+.flavorImage,
+.heroWorthyImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contentSide {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px;
+}
+
+.indexLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-burgundy);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.flavorTitle {
+  font-family: var(--font-headings);
+  font-size: 44px;
+  line-height: 1.2;
+}
+
+.accentLine {
+  width: 60px;
+  height: 3px;
+  background-color: var(--color-burgundy);
+}
+
+.tagline {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Dynamic Class Color Toggles */
+.whiteText {
+  color: var(--color-white);
+}
+
+.darkText {
+  color: var(--color-burgundy);
+}
+
+.goldText {
+  color: var(--color-saffron-gold) !important;
+}
+
+.goldLine {
+  background-color: var(--color-saffron-gold) !important;
+}
+
+@media (max-width: 992px) {
+  .flavorContainer {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .reverseImage {
+    order: 0;
+  }
+  
+  .contentSide {
+    align-items: center;
+    text-align: center;
+  }
+  
+  .accentLine {
+    margin: 0 auto;
+  }
+  
+  .imageCard {
+    height: 400px;
+    max-width: 320px;
+  }
+  
+  .flavorTitle {
+    font-size: 32px;
+  }
+}
