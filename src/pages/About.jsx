@@ -73,7 +73,7 @@ export default function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <img src={valuesImg} alt="Fresh Falooda Preparation Ingredients" className={styles.storyImg} />
+            <img src={valuesImg} alt="Fresh Falooda Preparation Ingredients" className={`${styles.storyImg} watermark-hide`} />
             <div className={styles.imageOverlayText}>
               <h4>Handcrafted Premium Quality</h4>
               <p>Fresh daily prep since launch</p>

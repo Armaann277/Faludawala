@@ -13,6 +13,41 @@
   pointer-events: none;
 }
 
+.patternOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  background-image: 
+    radial-gradient(circle at 15% 25%, rgba(255,255,255,0.08) 0%, transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(255,255,255,0.06) 0%, transparent 45%),
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,0.04) 0%, transparent 60%);
+  mix-blend-mode: overlay;
+}
+
+.motifLayer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.motifSvg {
+  width: 80vmin;
+  height: 80vmin;
+  max-width: 500px;
+  max-height: 500px;
+}
+
 .introHeader {
   position: relative;
   z-index: 1;
@@ -63,11 +98,12 @@
 }
 
 .imageCard {
+  position: relative;
   width: 100%;
   max-width: 420px;
   height: 500px;
   border-radius: var(--border-radius-lg);
-  overflow: hidden;
+  overflow: visible;
   box-shadow: var(--shadow-lg);
   border: 6px solid var(--color-white);
   transition: transform 0.5s ease;
@@ -82,17 +118,83 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  border-radius: 10px;
+}
+
+.cornerTL,
+.cornerTR,
+.cornerBL,
+.cornerBR {
+  position: absolute;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  border-color: var(--color-saffron-gold);
+  border-style: solid;
+  opacity: 0.7;
+}
+
+.cornerTL { top: -9px; left: -9px; border-width: 3px 0 0 3px; border-radius: 6px 0 0 0; }
+.cornerTR { top: -9px; right: -9px; border-width: 3px 3px 0 0; border-radius: 0 6px 0 0; }
+.cornerBL { bottom: -9px; left: -9px; border-width: 0 0 3px 3px; border-radius: 0 0 0 6px; }
+.cornerBR { bottom: -9px; right: -9px; border-width: 0 3px 3px 0; border-radius: 0 0 6px 0; }
+
+.ingredientPills {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+  z-index: 3;
+}
+
+.pill {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 50px;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.pillDark {
+  background: rgba(43, 27, 20, 0.75);
+  color: var(--color-white);
+}
+
+.pillLight {
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--color-espresso);
 }
 
 .contentSide {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 16px;
+  gap: 12px;
   padding: 24px;
+  overflow: hidden;
+}
+
+.flavorNumber {
+  position: absolute;
+  top: -10px;
+  right: 0;
+  font-family: var(--font-headings);
+  font-size: 100px;
+  font-weight: 700;
+  line-height: 1;
+  color: inherit;
+  opacity: 0.06;
+  pointer-events: none;
+  user-select: none;
 }
 
 .indexLabel {
+  position: relative;
+  z-index: 1;
   font-size: 13px;
   font-weight: 600;
   color: var(--color-burgundy);
@@ -101,6 +203,8 @@
 }
 
 .flavorTitle {
+  position: relative;
+  z-index: 1;
   font-family: var(--font-headings);
   font-size: 44px;
   line-height: 1.2;
@@ -117,7 +221,6 @@
   line-height: 1.6;
 }
 
-/* Dynamic Class Color Toggles */
 .whiteText {
   color: var(--color-white);
 }
@@ -134,31 +237,86 @@
   background-color: var(--color-saffron-gold) !important;
 }
 
+.description {
+  font-size: 14px;
+  line-height: 1.7;
+  opacity: 0.85;
+}
+
+.ingredientRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.inlinePill {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 50px;
+}
+
+.inlinePillDark {
+  background: rgba(43, 27, 20, 0.08);
+  color: var(--color-espresso);
+  border: 1px solid rgba(43, 27, 20, 0.1);
+}
+
+.inlinePillLight {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--color-white);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
 @media (max-width: 992px) {
   .flavorContainer {
     grid-template-columns: 1fr;
     gap: 40px;
   }
-  
+
   .reverseImage {
     order: 0;
   }
-  
+
   .contentSide {
     align-items: center;
     text-align: center;
   }
-  
+
   .accentLine {
     margin: 0 auto;
   }
-  
+
   .imageCard {
     height: 400px;
     max-width: 320px;
   }
-  
+
   .flavorTitle {
     font-size: 32px;
+  }
+
+  .flavorNumber {
+    font-size: 72px;
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 576px) {
+  .imageCard {
+    height: 280px;
+    max-width: 280px;
+  }
+
+  .flavorNumber {
+    font-size: 56px;
+  }
+
+  .pill {
+    font-size: 9px;
+    padding: 2px 8px;
   }
 }

@@ -46,7 +46,8 @@
   align-items: center;
   gap: 12px;
   margin-top: 12px;
-  width: 150px;
+  max-width: 150px;
+  width: 100%;
 }
 
 .line {

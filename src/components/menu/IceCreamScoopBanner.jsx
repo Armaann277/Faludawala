@@ -14,7 +14,7 @@ export default function IceCreamScoopBanner() {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <img src={scoopImg} alt="Premium Ice Cream Scoop Tub" className={styles.bannerImg} />
+          <img src={scoopImg} alt="Premium Ice Cream Scoop Tub" className={`${styles.bannerImg} watermark-hide`} />
         </motion.div>
         
         <motion.div 

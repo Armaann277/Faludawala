@@ -49,7 +49,7 @@ export default function InstagramGallery() {
           {GALLERY_IMAGES.map((img, idx) => (
             <motion.a 
               key={idx}
-              href="https://www.instagram.com/mr.faludawala"
+              href="https://www.instagram.com/mr.faludawala?utm_source=qr"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.gridCard}
@@ -58,7 +58,7 @@ export default function InstagramGallery() {
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.5, delay: idx * 0.05 }}
             >
-              <img src={img.src} alt={img.alt} className={styles.cardImage} />
+              <img src={img.src} alt={img.alt} className={`${styles.cardImage} watermark-hide`} />
               <div className={styles.hoverOverlay}>
                 <InstagramIcon className={styles.instaIcon} size={24} />
                 <span className={styles.overlayText}>@mr.faludawala</span>
@@ -70,7 +70,7 @@ export default function InstagramGallery() {
         {/* Follow CTA Button */}
         <div className={styles.ctaWrapper}>
           <a 
-            href="https://www.instagram.com/mr.faludawala" 
+            href="https://www.instagram.com/mr.faludawala?utm_source=qr" 
             target="_blank" 
             rel="noopener noreferrer" 
             className={styles.followBtn}

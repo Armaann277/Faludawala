@@ -32,7 +32,7 @@ export default function SignatureStrip() {
   ];
 
   return (
-    <section className={styles.stripSection}>
+    <section className={styles.stripSection} style={{ position: 'relative', zIndex: 1 }}>
       <div className={`container ${styles.stripContainer}`}>
         {stats.map((stat, idx) => (
           <div key={idx} className={styles.statCard}>

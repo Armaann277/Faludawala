@@ -27,7 +27,7 @@ export const menuCategories = [
         id: 'classic-falooda',
         name: 'The Classic Falooda',
         description: 'A Timeless Rose & Saffron Milkshake with Premium Nuts',
-        image: img3,
+        image: img16,
         colorHex: '#E39CB3',
         isDark: false
       },
@@ -35,7 +35,7 @@ export const menuCategories = [
         id: 'royal-rose-falooda',
         name: 'The Royal Rose Falooda',
         description: 'Pure Rose Bliss',
-        image: img16,
+        image: img3,
         colorHex: '#8E2A48',
         isDark: true
       },
@@ -43,7 +43,7 @@ export const menuCategories = [
         id: 'kesar-badam-special',
         name: 'The Kesar Badam Special Falooda',
         description: 'A Rich, Saffron & Almond Delicacy',
-        image: img5,
+        image: img14,
         colorHex: '#D9A441',
         isDark: false
       },
@@ -51,7 +51,7 @@ export const menuCategories = [
         id: 'kesar-pista-special',
         name: 'The Kesar Pista Special Falooda',
         description: 'A Rich, Saffron & Pistachio Delicacy',
-        image: img6,
+        image: img13,
         colorHex: '#B7C285',
         isDark: false
       },
@@ -59,7 +59,7 @@ export const menuCategories = [
         id: 'dry-fruits-maharaja',
         name: 'The Dry Fruits Maharaja Falooda',
         description: 'Opulent Dry Fruits',
-        image: img15,
+        image: img4,
         colorHex: '#C9A227',
         isDark: false
       },
@@ -67,7 +67,7 @@ export const menuCategories = [
         id: 'paan-gulkand-special',
         name: 'The Paan Gulkand Special Falooda',
         description: 'An Exotic, Rose & Betel Leaf Delicacy',
-        image: img4,
+        image: img15,
         colorHex: '#8FAE6B',
         isDark: false
       }
@@ -82,7 +82,7 @@ export const menuCategories = [
         id: 'loaded-mango-falooda',
         name: 'The Loaded Mango Falooda',
         description: 'Pure Mango Bliss',
-        image: img17,
+        image: img2,
         colorHex: '#F0932B',
         isDark: false
       },
@@ -90,7 +90,7 @@ export const menuCategories = [
         id: 'strawberry-special-falooda',
         name: 'The Strawberry Special Falooda',
         description: 'A Refreshing Strawberry Delicacy',
-        image: img8,
+        image: img11,
         colorHex: '#E4536B',
         isDark: true
       },
@@ -98,7 +98,7 @@ export const menuCategories = [
         id: 'black-currant-blast',
         name: 'The Black Currant Blast Falooda',
         description: 'Exotic Berry Creaminess',
-        image: img14,
+        image: img5,
         colorHex: '#5B2A6E',
         isDark: true
       },
@@ -106,7 +106,7 @@ export const menuCategories = [
         id: 'tender-coconut-cloud',
         name: 'The Tender Coconut Cloud Falooda',
         description: 'Tropical Paradise Bliss',
-        image: img10,
+        image: img9,
         colorHex: '#FAF6EF',
         isDark: false
       },
@@ -114,7 +114,7 @@ export const menuCategories = [
         id: 'sitafal-special-falooda',
         name: 'The Sitafal Special Falooda',
         description: 'A Rich, Creamy Sitafal Delicacy',
-        image: img7,
+        image: img12,
         colorHex: '#EDE0C8',
         isDark: false
       }
@@ -129,7 +129,7 @@ export const menuCategories = [
         id: 'belgian-choco-blast',
         name: 'The Belgian Choco Blast Falooda',
         description: 'Indulgent Chocolate Explosion',
-        image: img9,
+        image: img10,
         colorHex: '#3B2418',
         isDark: true
       },
@@ -137,7 +137,7 @@ export const menuCategories = [
         id: 'classic-chocolate-falooda',
         name: 'The Classic Chocolate Falooda',
         description: 'Velvety Cocoa Bliss',
-        image: img13,
+        image: img6,
         colorHex: '#4A2E20',
         isDark: true
       },
@@ -145,7 +145,7 @@ export const menuCategories = [
         id: 'crunchy-oreo-falooda',
         name: 'The Crunchy Oreo Falooda',
         description: 'Indulgent Chocolate Cookie Blast',
-        image: img11,
+        image: img8,
         colorHex: '#5E4A3D',
         isDark: true
       },
@@ -153,7 +153,7 @@ export const menuCategories = [
         id: 'lotus-biscoff-magic',
         name: 'The Lotus Biscoff Magic Falooda',
         description: 'Caramelized Cookie Dream',
-        image: img12,
+        image: img7,
         colorHex: '#C08A45',
         isDark: false
       }
@@ -168,7 +168,7 @@ export const menuCategories = [
         id: 'premium-ice-cream-scoop',
         name: 'Mr. Faludawala Premium Ice Cream Scoop',
         description: '100% Pure Veg',
-        image: img2,
+        image: img17,
         colorHex: '#FAF6EF',
         isDark: false
       }

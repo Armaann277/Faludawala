@@ -148,6 +148,14 @@
   color: var(--color-espresso);
 }
 
+.mapEmbed {
+  margin-bottom: 16px;
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  line-height: 0;
+}
+
 .mapBtn {
   display: inline-flex;
   align-items: center;

@@ -25,8 +25,8 @@
   --flavor-loaded-mango: #F0932B;
 
   /* Font Families */
-  --font-headings: 'Playfair Display', serif;
-  --font-body: 'Poppins', sans-serif;
+  --font-headings: 'Cormorant Garamond', serif;
+  --font-body: 'DM Sans', sans-serif;
 
   /* Transitions & Shadows */
   --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);

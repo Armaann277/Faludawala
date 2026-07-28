@@ -74,7 +74,7 @@ export default function Contact() {
                 <h3>Operating Hours</h3>
               </div>
               <ul className={styles.timingsList}>
-                <li><strong>Monday - Sunday:</strong> 11:00 AM - 11:30 PM</li>
+                <li><strong>Monday - Sunday:</strong> 11:00 AM - 2:00 AM</li>
                 <li><strong>Delivery requests:</strong> Closes at 11:00 PM</li>
               </ul>
             </motion.div>
@@ -97,14 +97,28 @@ export default function Contact() {
               <div className={styles.addressBlock}>
                 <h4 className={styles.addressTitle}>Store Address</h4>
                 <p className={styles.addressText}>
-                  {/* // TODO(client): paste exact address text */}
-                  [Address Details Pending - TODO(client)]
+                  Shop No. 2, Skyline Building, Andheri - Kurla Road, Chakala,<br />
+                  Next to Divine Child High School (Opp. Domino's Pizza),<br />
+                  Andheri East, Mumbai, Maharashtra 400093
                 </p>
+              </div>
+
+              <div className={styles.mapEmbed}>
+                <iframe 
+                  src="https://maps.google.com/maps?q=Mr.+Faludawala,+Shop+No.+2,+Skyline+Building,+Andheri+Kurla+Road,+Chakala,+Mumbai+400093&output=embed&z=16" 
+                  width="100%" 
+                  height="220" 
+                  style={{ border: 0, borderRadius: '12px' }} 
+                  allowFullScreen="" 
+                  loading="lazy" 
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Mr. Faludawala Store Location"
+                />
               </div>
 
               <div className={styles.btnRow}>
                 <a 
-                  href="https://share.google/ODrOjBqaqWqP1yvXd" 
+                  href="https://maps.google.com/maps?q=Shop+No.+2+Skyline+Building+Andheri+Kurla+Road+Chakala+Mumbai+400093" 
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className={styles.mapBtn}
@@ -118,11 +132,11 @@ export default function Contact() {
               <div className={styles.socialRow}>
                 <h4>Follow Our Handles</h4>
                 <div className={styles.socialLinks}>
-                  <a href="https://www.instagram.com/mr.faludawala" target="_blank" rel="noopener noreferrer" className={styles.socialBtn} aria-label="Instagram">
+                  <a href="https://www.instagram.com/mr.faludawala?utm_source=qr" target="_blank" rel="noopener noreferrer" className={styles.socialBtn} aria-label="Instagram">
                     <InstagramIcon size={18} />
                     <span>Instagram</span>
                   </a>
-                  <a href="https://youtube.com/@mr.faludawala" target="_blank" rel="noopener noreferrer" className={styles.socialBtn} aria-label="YouTube">
+                  <a href="https://youtube.com/@mr.faludawala?si=DHkCiklwhjDlcvi6" target="_blank" rel="noopener noreferrer" className={styles.socialBtn} aria-label="YouTube">
                     <YoutubeIcon size={18} />
                     <span>YouTube</span>
                   </a>

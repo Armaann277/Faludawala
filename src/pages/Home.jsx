@@ -2,8 +2,8 @@ import React from 'react';
 import Hero from '../components/home/Hero';
 import SignatureStrip from '../components/home/SignatureStrip';
 import FlavorColorShowcase from '../components/home/FlavorColorShowcase';
-import BrandStory from '../components/home/BrandStory';
-import InstagramGallery from '../components/home/InstagramGallery';
+import Craftsmanship from '../components/home/Craftsmanship';
+import InstagramFeed from '../components/home/InstagramFeed';
 
 export default function Home() {
   return (
@@ -11,8 +11,8 @@ export default function Home() {
       <Hero />
       <SignatureStrip />
       <FlavorColorShowcase />
-      <BrandStory />
-      <InstagramGallery />
+      <Craftsmanship />
+      <InstagramFeed />
     </>
   );
 }

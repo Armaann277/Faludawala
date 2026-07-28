@@ -19,7 +19,7 @@ export default function BrandStory() {
           transition={{ duration: 0.8 }}
         >
           <div className={styles.imageFrame}>
-            <img src={storyBg} alt="Handcrafted Premium Falooda Preparation" className={styles.storyImage} />
+            <img src={storyBg} alt="Handcrafted Premium Falooda Preparation" className={`${styles.storyImage} watermark-hide`} />
             <div className={styles.pureVegTag}>
               <span className={styles.dot}></span>
               <span>100% Pure Veg</span>

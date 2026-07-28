@@ -7,6 +7,7 @@ import { useState, useEffect } from 'react';
 export function useScrollColorTheme(selector = '[data-flavor-color]', defaultColor = '#FBF4E8') {
   const [activeColor, setActiveColor] = useState(defaultColor);
   const [isDarkText, setIsDarkText] = useState(false);
+  const [activeId, setActiveId] = useState(null);
 
   useEffect(() => {
     const sections = document.querySelectorAll(selector);
@@ -14,7 +15,7 @@ export function useScrollColorTheme(selector = '[data-flavor-color]', defaultCol
 
     const observerOptions = {
       root: null,
-      rootMargin: '-40% 0px -40% 0px', // focused in the middle of screen
+      rootMargin: '-40% 0px -40% 0px',
       threshold: 0
     };
 
@@ -23,9 +24,11 @@ export function useScrollColorTheme(selector = '[data-flavor-color]', defaultCol
         if (entry.isIntersecting) {
           const color = entry.target.getAttribute('data-flavor-color');
           const darkAttr = entry.target.getAttribute('data-is-dark');
+          const id = entry.target.getAttribute('data-flavor-id');
           if (color) {
             setActiveColor(color);
             setIsDarkText(darkAttr === 'true');
+            if (id) setActiveId(id);
           }
         }
       });
@@ -38,5 +41,5 @@ export function useScrollColorTheme(selector = '[data-flavor-color]', defaultCol
     };
   }, [selector]);
 
-  return { activeColor, isDarkText };
+  return { activeColor, isDarkText, activeId };
 }

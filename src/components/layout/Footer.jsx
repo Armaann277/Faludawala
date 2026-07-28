@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MessageCircle, MapPin, Crown } from 'lucide-react';
+import { MessageCircle, MapPin, Clock } from 'lucide-react';
 import styles from './Footer.module.css';
+import brandLogo from '../../assets/brand-logo.png';
 
 // Inline social SVGs for robustness
 const InstagramIcon = ({ size = 20 }) => (
@@ -18,10 +19,9 @@ export default function Footer() {
       <div className={styles.footerContainer}>
         {/* Brand Block */}
         <div className={styles.brandBlock}>
-          <div className={styles.logo}>
-            <Crown size={22} className={styles.logoIcon} />
-            <span className={styles.logoText}>Mr. Faludawala</span>
-          </div>
+          <Link to="/" className={styles.logo}>
+            <img src={brandLogo} alt="Mr. Faludawala" className={styles.logoImg} />
+          </Link>
           <p className={styles.brandDesc}>
             Royal Indian dessert tradition made fresh, premium, and 100% pure vegetarian.
           </p>
@@ -29,10 +29,10 @@ export default function Footer() {
             <a href="https://wa.me/919987739992" target="_blank" rel="noopener noreferrer" className={styles.socialLink} aria-label="WhatsApp">
               <MessageCircle size={20} />
             </a>
-            <a href="https://www.instagram.com/mr.faludawala" target="_blank" rel="noopener noreferrer" className={styles.socialLink} aria-label="Instagram">
+            <a href="https://www.instagram.com/mr.faludawala?utm_source=qr" target="_blank" rel="noopener noreferrer" className={styles.socialLink} aria-label="Instagram">
               <InstagramIcon size={20} />
             </a>
-            <a href="https://youtube.com/@mr.faludawala" target="_blank" rel="noopener noreferrer" className={styles.socialLink} aria-label="YouTube">
+            <a href="https://youtube.com/@mr.faludawala?si=DHkCiklwhjDlcvi6" target="_blank" rel="noopener noreferrer" className={styles.socialLink} aria-label="YouTube">
               <YoutubeIcon size={20} />
             </a>
           </div>
@@ -54,11 +54,29 @@ export default function Footer() {
         <div className={styles.contactBlock}>
           <h3 className={styles.blockTitle}>Store Location</h3>
           <p className={styles.address}>
-            {/* // TODO(client): paste exact address text */}
-            [Address Details Pending - TODO(client)]
+            Shop No. 2, Skyline Building,<br />
+            Andheri - Kurla Road, Chakala,<br />
+            Andheri East, Mumbai 400093
           </p>
+          <div className={styles.hours}>
+            <Clock size={14} className={styles.hoursIcon} />
+            <span className={styles.hoursLabel}>Open Daily</span>
+            <span className={styles.hoursTime}>11:00 AM – 2:00 AM</span>
+          </div>
+          <div className={styles.mapEmbed}>
+            <iframe 
+              src="https://maps.google.com/maps?q=Mr.+Faludawala,+Shop+No.+2,+Skyline+Building,+Andheri+Kurla+Road,+Chakala,+Mumbai+400093&output=embed&z=15" 
+              width="100%" 
+              height="180" 
+              style={{ border: 0, borderRadius: '10px' }} 
+              allowFullScreen="" 
+              loading="lazy" 
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Mr. Faludawala Location"
+            />
+          </div>
           <a 
-            href="https://share.google/ODrOjBqaqWqP1yvXd" 
+            href="https://maps.google.com/maps?q=Shop+No.+2+Skyline+Building+Andheri+Kurla+Road+Chakala+Mumbai+400093" 
             target="_blank" 
             rel="noopener noreferrer" 
             className={styles.mapButton}
@@ -74,6 +92,15 @@ export default function Footer() {
           <p className={styles.copyright}>© 2026 Mr. Faludawala. All rights reserved.</p>
           <span className={styles.vegBadge}>100% Pure Vegetarian</span>
         </div>
+      </div>
+
+      <div className={styles.creditBar}>
+        <p className={styles.creditText}>
+          Designed & Developed by{' '}
+          <a href="https://westmere.io" target="_blank" rel="noopener noreferrer" className={styles.creditLink}>
+            Westmere
+          </a>
+        </p>
       </div>
     </footer>
   );
